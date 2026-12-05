@@ -12,6 +12,7 @@
   - tests/platforms/LiteX/LiteX_Linux_VexRiscv.robot
   - tests/platforms/BeagleV-StarLight.robot
   - tests/platforms/NRF52840.robot
+  - tests/platforms/NRF52840_USBD_Enumeration.robot
   - tests/platforms/PolarFireSoC.robot
   - tests/platforms/Renesas_DA14592.robot
   - tests/platforms/Renesas_RZ_G2L.robot
@@ -145,6 +146,7 @@
 - tests/platforms/ARMv8R-Xen.robot
 - tests/platforms/ARMv8M.robot
 - tests/peripherals/NRF52840_GPIO.robot
+- tests/peripherals/NRF52840_USBD.robot
 - tests/platforms/nucleo_wba52cg.robot
 - tests/unit-tests/page-access-via-io.robot
 - tests/unit-tests/precise-pause.robot
