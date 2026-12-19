@@ -80,6 +80,9 @@ timer4: Timers.NRF52840_Timer @ sysbus 0x4001B000
 i2s: Sound.NRF52840_I2S @ sysbus 0x40025000
     -> nvic@37
 
+usbd: USB.NRF_USBD @ sysbus 0x40027000
+    -> nvic@39
+
 pdm: Sound.NRF52840_PDM @ sysbus 0x4001D000
     -> nvic@29
 
